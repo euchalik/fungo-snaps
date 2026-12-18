@@ -1,0 +1,20 @@
+{
+ "days": [
+  {
+   "cards": [
+    {
+     "f": "cards/snow_f.jpg",
+     "b": "cards/snow_b.jpg"
+    },
+    {
+     "f": "cards/man_f.jpg",
+     "b": "cards/man_b.jpg"
+    },
+    {
+     "f": "cards/lights_f.jpg",
+     "b": "cards/lights_b.jpg"
+    }
+   ]
+  }
+ ]
+}
