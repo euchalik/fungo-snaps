@@ -1,0 +1,42 @@
+[
+ {
+  "name": "Beach",
+  "selfie": "beach_s.jpg",
+  "game": "beach_g.jpg"
+ },
+ {
+  "name": "Leaf Pile",
+  "selfie": "leaf_s.jpg",
+  "game": "leaf_g.jpg"
+ },
+ {
+  "name": "Carousel",
+  "selfie": "carousel_s.jpg",
+  "game": "carousel_g.jpg"
+ },
+ {
+  "name": "Snowfall",
+  "selfie": "snow_s.jpg",
+  "game": "snow_g.jpg"
+ },
+ {
+  "name": "Coral Reef",
+  "selfie": "coral_s.jpg",
+  "game": "coral_g.jpg"
+ },
+ {
+  "name": "Supermarket",
+  "selfie": "market_s.jpg",
+  "game": "market_g.jpg"
+ },
+ {
+  "name": "Orbit",
+  "selfie": "orbit_s.jpg",
+  "game": "orbit_g.jpg"
+ },
+ {
+  "name": "Christmas Eve",
+  "selfie": "xmas_s.jpg",
+  "game": "xmas_g.jpg"
+ }
+]
