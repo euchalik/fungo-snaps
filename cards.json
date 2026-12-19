@@ -335,6 +335,22 @@
      "b": "cards/sl_gold_b.jpg"
     }
    ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/at_paint_f.jpg",
+     "b": "cards/at_paint_b.jpg"
+    },
+    {
+     "f": "cards/at_bow_f.jpg",
+     "b": "cards/at_bow_b.jpg"
+    },
+    {
+     "f": "cards/at_splat_f.jpg",
+     "b": "cards/at_splat_b.jpg"
+    }
+   ]
   }
  ]
 }
