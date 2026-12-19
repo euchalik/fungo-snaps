@@ -303,6 +303,22 @@
      "b": "cards/wt_houses_b.jpg"
     }
    ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/bt_bumps_f.jpg",
+     "b": "cards/bt_bumps_b.jpg"
+    },
+    {
+     "f": "cards/bt_green_f.jpg",
+     "b": "cards/bt_green_b.jpg"
+    },
+    {
+     "f": "cards/bt_guy_f.jpg",
+     "b": "cards/bt_guy_b.jpg"
+    }
+   ]
   }
  ]
 }
