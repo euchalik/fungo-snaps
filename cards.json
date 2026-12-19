@@ -127,6 +127,22 @@
      "b": "cards/s_reeds_b.jpg"
     }
    ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/c3_branch_f.jpg",
+     "b": "cards/c3_branch_b.jpg"
+    },
+    {
+     "f": "cards/c3_vine_f.jpg",
+     "b": "cards/c3_vine_b.jpg"
+    },
+    {
+     "f": "cards/c3_bug_f.jpg",
+     "b": "cards/c3_bug_b.jpg"
+    }
+   ]
   }
  ]
 }
