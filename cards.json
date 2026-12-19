@@ -367,6 +367,22 @@
      "b": "cards/rt_car_b.jpg"
     }
    ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/rc_tv_f.jpg",
+     "b": "cards/rc_tv_b.jpg"
+    },
+    {
+     "f": "cards/rc_top_f.jpg",
+     "b": "cards/rc_top_b.jpg"
+    },
+    {
+     "f": "cards/rc_hi_f.jpg",
+     "b": "cards/rc_hi_b.jpg"
+    }
+   ]
   }
  ]
 }
