@@ -319,6 +319,22 @@
      "b": "cards/bt_guy_b.jpg"
     }
    ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/sl_glow_f.jpg",
+     "b": "cards/sl_glow_b.jpg"
+    },
+    {
+     "f": "cards/sl_purple_f.jpg",
+     "b": "cards/sl_purple_b.jpg"
+    },
+    {
+     "f": "cards/sl_gold_f.jpg",
+     "b": "cards/sl_gold_b.jpg"
+    }
+   ]
   }
  ]
 }
