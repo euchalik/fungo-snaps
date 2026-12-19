@@ -271,6 +271,22 @@
      "b": "cards/cs_beetle_b.jpg"
     }
    ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/dw_rack_f.jpg",
+     "b": "cards/dw_rack_b.jpg"
+    },
+    {
+     "f": "cards/dw_hello_f.jpg",
+     "b": "cards/dw_hello_b.jpg"
+    },
+    {
+     "f": "cards/dw_bubble_f.jpg",
+     "b": "cards/dw_bubble_b.jpg"
+    }
+   ]
   }
  ]
 }
