@@ -287,6 +287,22 @@
      "b": "cards/dw_bubble_b.jpg"
     }
    ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/wt_stones_f.jpg",
+     "b": "cards/wt_stones_b.jpg"
+    },
+    {
+     "f": "cards/wt_trunk_f.jpg",
+     "b": "cards/wt_trunk_b.jpg"
+    },
+    {
+     "f": "cards/wt_houses_f.jpg",
+     "b": "cards/wt_houses_b.jpg"
+    }
+   ]
   }
  ]
 }
