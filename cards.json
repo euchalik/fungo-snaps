@@ -207,6 +207,22 @@
      "b": "cards/xm_town_b.jpg"
     }
    ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/cc_glow_f.jpg",
+     "b": "cards/cc_glow_b.jpg"
+    },
+    {
+     "f": "cards/cc_wave_f.jpg",
+     "b": "cards/cc_wave_b.jpg"
+    },
+    {
+     "f": "cards/cc_point_f.jpg",
+     "b": "cards/cc_point_b.jpg"
+    }
+   ]
   }
  ]
 }
