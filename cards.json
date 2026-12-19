@@ -255,6 +255,22 @@
      "b": "cards/lr_dust_b.jpg"
     }
    ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/cs_aloe_f.jpg",
+     "b": "cards/cs_aloe_b.jpg"
+    },
+    {
+     "f": "cards/cs_sky_f.jpg",
+     "b": "cards/cs_sky_b.jpg"
+    },
+    {
+     "f": "cards/cs_beetle_f.jpg",
+     "b": "cards/cs_beetle_b.jpg"
+    }
+   ]
   }
  ]
 }
