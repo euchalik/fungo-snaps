@@ -239,6 +239,22 @@
      "b": "cards/cr_spiky_b.jpg"
     }
    ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/lr_blocks_f.jpg",
+     "b": "cards/lr_blocks_b.jpg"
+    },
+    {
+     "f": "cards/lr_remote_f.jpg",
+     "b": "cards/lr_remote_b.jpg"
+    },
+    {
+     "f": "cards/lr_dust_f.jpg",
+     "b": "cards/lr_dust_b.jpg"
+    }
+   ]
   }
  ]
 }
