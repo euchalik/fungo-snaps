@@ -1,0 +1,4 @@
+{"level":"Snowfall","finds":[
+ {"id":"s1","x":178,"settle":5000,"pose":"FindCatch","look":-1.45,"face":"Excited","wait":6000,"cam":{"cx":0.6,"dist":6.0,"ch":0.9,"lh":1.0,"fov":32}},
+ {"id":"s2","x":106,"settle":5000,"pose":"FindCatch","look":-1.45,"face":"Joy","wait":6000,"cam":{"cx":-0.8,"dist":6.0,"ch":0.8,"lh":1.1,"fov":32}},
+ {"id":"s3","x":44,"settle":5000,"pose":"FindCatch","look":-1.45,"face":"Excited","wait":6000,"cam":{"cx":0.5,"dist":6.0,"ch":0.9,"lh":1.0,"fov":32}}]}

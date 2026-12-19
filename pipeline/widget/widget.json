@@ -1,0 +1,33 @@
+{
+ "skill": "8c08d1b6.8e8e8fb4",
+ "harness": "1.1",
+ "name": "Fungo Journal",
+ "prompt": "Fungo journaling as he explores the 3D game: polaroid cards, photo with a caption on one side and his note on the other, tap to flip. A level a day. Minimum text.",
+ "look": {
+  "level": 4,
+  "style": "Polaroid journal",
+  "idea": "What Fungo found today",
+  "hero": "A polaroid card",
+  "archetype": "picture",
+  "palette": "cards on deep plum",
+  "type": "text drawn in the card images"
+ },
+ "hosts": [
+  "raw.githubusercontent.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 180
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 30
+  }
+ ]
+}

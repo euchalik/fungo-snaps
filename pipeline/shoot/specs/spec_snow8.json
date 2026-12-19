@@ -1,0 +1,5 @@
+{"level":"Snowfall","finds":[
+ {"id":"ice","x":189.6,"settle":5000,"pose":"FindReach","look":-0.3,"face":"Surprised","wait":5000,"cam":{"cx":1.5,"dist":6,"ch":1.0,"lx":1.5,"lh":0.3,"fov":36},
+  "vars":[{"cx":1.5,"dist":6,"ch":1.0,"lx":1.5,"lh":0.3},{"cx":-1,"dist":7,"ch":1.6,"lx":2,"lh":0},{"cx":3,"dist":8,"ch":2,"lx":2.5,"lh":-0.5,"fov":40},{"cx":0.5,"dist":4.5,"ch":0.9,"lx":0.6,"lh":0.6,"fov":40}]},
+ {"id":"lights","x":19.0,"settle":5000,"pose":"FindPoint","look":-1.0,"face":"Joy","wait":5000,"cam":{"cx":1,"dist":7,"ch":1.3,"lx":1.5,"lh":1.5,"fov":40},
+  "vars":[{"cx":1,"dist":7,"ch":1.3,"lx":1.5,"lh":1.5},{"cx":-1,"dist":8,"ch":1.0,"lx":2,"lh":2,"fov":42},{"cx":2.5,"dist":9,"ch":1.6,"lx":2.5,"lh":1.8,"fov":42},{"cx":0.3,"dist":5,"ch":1.0,"lx":0.8,"lh":1.0,"fov":42}]}]}

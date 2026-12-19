@@ -1,0 +1,6 @@
+{"level":"Snowfall","finds":[
+ {"id":"snow1","x":92,"pose":"DanceArmsUp","full":true,"look":-1.57,"face":"Excited","cam":{"cx":0.6,"dist":3.2,"ch":0.3,"lh":1.6,"fov":60}},
+ {"id":"snow2","x":127.2,"pose":"Wave","full":true,"look":-0.9,"face":"Joy","cam":{"cx":-2.5,"dist":5.5,"ch":0.6,"lx":2.2,"lz":-3.5,"lh":2.6,"fov":60}},
+ {"id":"snow3","x":153.7,"pose":"Sit","full":true,"hold":20,"look":-1.2,"face":"Happy","cam":{"cx":1.2,"dist":3.6,"ch":1.4,"lh":0.6,"fov":55}},
+ {"id":"snow4","x":189.4,"pose":"Teeter","full":true,"look":-0.5,"face":"Scared","cam":{"cx":-1.5,"dist":3.8,"ch":1.2,"lx":1.6,"lh":0.3,"fov":58}},
+ {"id":"snow5","x":"snail","fx":-1.6,"pose":"Crouch","full":true,"hold":12,"look":-0.4,"face":"Curious","cam":{"cx":0.3,"dist":2.6,"ch":0.4,"lx":0.9,"lh":0.4,"fov":55}}]}
