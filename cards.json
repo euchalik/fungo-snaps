@@ -159,6 +159,22 @@
      "b": "cards/cl_up_b.jpg"
     }
    ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/go_mush_f.jpg",
+     "b": "cards/go_mush_b.jpg"
+    },
+    {
+     "f": "cards/go_roots_f.jpg",
+     "b": "cards/go_roots_b.jpg"
+    },
+    {
+     "f": "cards/go_shelf_f.jpg",
+     "b": "cards/go_shelf_b.jpg"
+    }
+   ]
   }
  ]
 }
