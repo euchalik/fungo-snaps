@@ -175,6 +175,22 @@
      "b": "cards/go_shelf_b.jpg"
     }
    ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/ca_under_f.jpg",
+     "b": "cards/ca_under_b.jpg"
+    },
+    {
+     "f": "cards/ca_point_f.jpg",
+     "b": "cards/ca_point_b.jpg"
+    },
+    {
+     "f": "cards/ca_pole_f.jpg",
+     "b": "cards/ca_pole_b.jpg"
+    }
+   ]
   }
  ]
 }
