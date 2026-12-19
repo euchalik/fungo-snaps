@@ -399,6 +399,22 @@
      "b": "cards/pp_ledge_b.jpg"
     }
    ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/bq_rolls_f.jpg",
+     "b": "cards/bq_rolls_b.jpg"
+    },
+    {
+     "f": "cards/bq_leaf_f.jpg",
+     "b": "cards/bq_leaf_b.jpg"
+    },
+    {
+     "f": "cards/bq_candle_f.jpg",
+     "b": "cards/bq_candle_b.jpg"
+    }
+   ]
   }
  ]
 }
