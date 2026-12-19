@@ -383,6 +383,22 @@
      "b": "cards/rc_hi_b.jpg"
     }
    ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/pp_rocks_f.jpg",
+     "b": "cards/pp_rocks_b.jpg"
+    },
+    {
+     "f": "cards/pp_beetle_f.jpg",
+     "b": "cards/pp_beetle_b.jpg"
+    },
+    {
+     "f": "cards/pp_ledge_f.jpg",
+     "b": "cards/pp_ledge_b.jpg"
+    }
+   ]
   }
  ]
 }
