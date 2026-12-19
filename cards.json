@@ -191,6 +191,22 @@
      "b": "cards/ca_pole_b.jpg"
     }
    ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/xm_cane_f.jpg",
+     "b": "cards/xm_cane_b.jpg"
+    },
+    {
+     "f": "cards/xm_roof_f.jpg",
+     "b": "cards/xm_roof_b.jpg"
+    },
+    {
+     "f": "cards/xm_town_f.jpg",
+     "b": "cards/xm_town_b.jpg"
+    }
+   ]
   }
  ]
 }
