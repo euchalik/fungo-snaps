@@ -1,6 +1,6 @@
 # Fungo journal widget — handoff (Dec 19 2026)
 
-Week 1 is live (Dec 19): Snowfall, Beach, Leaf Pile, Supermarket, Orbit, Bath Time, Stork Marsh (cards `cards/b_*`, `l_*`, `m_*`, `o_*`, `t_*`, `s_*`). Next: later weeks. Everything needed to keep going is in `pipeline/`, full-res, nothing shrunk.
+All 25 3D levels are live (Dec 19): one day per level, 3 to 5 cards each, in cards.json order. Skipped: hidden retro sublevels, the cut Clay Beach, and the 2D classic levels (The Canopy, The Climb, etc.). Everything needed to keep going is in `pipeline/`, full-res, nothing shrunk.
 
 ## What it is
 iPhone widget "Fungo Journal" (Claude widget artifact, slug `5acb3af5-f2d5-4691-9ac9-c2f6b25649e3`, last version `1797628057-bdda`, url https://claude.ai/artifact/CDGsRPdK4q9dA4kTHdQFPQ). It reads `cards.json` from this repo (`https://raw.githubusercontent.com/euchalik/fungo-snaps/main/`) and shows two-sided polaroid cards: photo + caption on the front, a short note on the back. One level a day; next card every 30 min from today's day group; re-reads the list every 3 h (so new days appear with no republish). Small/large: tap flips. Medium: front and back side by side.
