@@ -223,6 +223,22 @@
      "b": "cards/cc_point_b.jpg"
     }
    ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/cr_lobster_f.jpg",
+     "b": "cards/cr_lobster_b.jpg"
+    },
+    {
+     "f": "cards/cr_jelly_f.jpg",
+     "b": "cards/cr_jelly_b.jpg"
+    },
+    {
+     "f": "cards/cr_spiky_f.jpg",
+     "b": "cards/cr_spiky_b.jpg"
+    }
+   ]
   }
  ]
 }
