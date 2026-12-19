@@ -15,6 +15,118 @@
      "b": "cards/lights_b.jpg"
     }
    ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/b_sea_f.jpg",
+     "b": "cards/b_sea_b.jpg"
+    },
+    {
+     "f": "cards/b_crab_f.jpg",
+     "b": "cards/b_crab_b.jpg"
+    },
+    {
+     "f": "cards/b_castle_f.jpg",
+     "b": "cards/b_castle_b.jpg"
+    },
+    {
+     "f": "cards/b_glasses_f.jpg",
+     "b": "cards/b_glasses_b.jpg"
+    },
+    {
+     "f": "cards/b_party_f.jpg",
+     "b": "cards/b_party_b.jpg"
+    }
+   ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/l_crunch_f.jpg",
+     "b": "cards/l_crunch_b.jpg"
+    },
+    {
+     "f": "cards/l_watch_f.jpg",
+     "b": "cards/l_watch_b.jpg"
+    },
+    {
+     "f": "cards/l_tunnel_f.jpg",
+     "b": "cards/l_tunnel_b.jpg"
+    }
+   ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/m_apples_f.jpg",
+     "b": "cards/m_apples_b.jpg"
+    },
+    {
+     "f": "cards/m_cold_f.jpg",
+     "b": "cards/m_cold_b.jpg"
+    },
+    {
+     "f": "cards/m_belt_f.jpg",
+     "b": "cards/m_belt_b.jpg"
+    }
+   ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/o_earth_f.jpg",
+     "b": "cards/o_earth_b.jpg"
+    },
+    {
+     "f": "cards/o_tiny_f.jpg",
+     "b": "cards/o_tiny_b.jpg"
+    },
+    {
+     "f": "cards/o_jump_f.jpg",
+     "b": "cards/o_jump_b.jpg"
+    }
+   ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/t_duck_f.jpg",
+     "b": "cards/t_duck_b.jpg"
+    },
+    {
+     "f": "cards/t_bear_f.jpg",
+     "b": "cards/t_bear_b.jpg"
+    },
+    {
+     "f": "cards/t_bubbles_f.jpg",
+     "b": "cards/t_bubbles_b.jpg"
+    },
+    {
+     "f": "cards/t_fall_f.jpg",
+     "b": "cards/t_fall_b.jpg"
+    },
+    {
+     "f": "cards/t_letters_f.jpg",
+     "b": "cards/t_letters_b.jpg"
+    }
+   ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/s_neck_f.jpg",
+     "b": "cards/s_neck_b.jpg"
+    },
+    {
+     "f": "cards/s_ride_f.jpg",
+     "b": "cards/s_ride_b.jpg"
+    },
+    {
+     "f": "cards/s_reeds_f.jpg",
+     "b": "cards/s_reeds_b.jpg"
+    }
+   ]
   }
  ]
 }
