@@ -351,6 +351,22 @@
      "b": "cards/at_splat_b.jpg"
     }
    ]
+  },
+  {
+   "cards": [
+    {
+     "f": "cards/rt_dash_f.jpg",
+     "b": "cards/rt_dash_b.jpg"
+    },
+    {
+     "f": "cards/rt_seat_f.jpg",
+     "b": "cards/rt_seat_b.jpg"
+    },
+    {
+     "f": "cards/rt_car_f.jpg",
+     "b": "cards/rt_car_b.jpg"
+    }
+   ]
   }
  ]
 }
