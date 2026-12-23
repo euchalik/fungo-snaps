@@ -37,3 +37,8 @@ Later weeks: everything Fungo can find (snail, squirrel, leaves, sandcastle, cra
 1. Get Eric's OK on Beach (fix sea: bigger, eyes open; party: crabs in frame; reshoot sunglasses), then add Day 2.
 2. Shoot and card days 3–7 in order, pose QC each, send phone-size previews, add each approved day.
 3. The snowman wave/point shots were hunched; recheck any Snowfall reshoot.
+
+## Generative journal (Dec 23)
+- A scheduled task ("Fungo journal entry", every 3 hours at :19, Pacific) shoots one live entry per run in the level of the day, following gen/RUN.md.
+- gen/plan.py picks the level (rotation by date, override with LEVEL), shoots candidates with the safe clips, writes sheet.jpg and plan.json. gen/card.py renders the polaroid and appends to journal.json (last 200 entries; fields id, day, level, t, f, b, cap, note).
+- The widget reads journal.json first (newest first), then the old cards.json deck. Arrows go back and forward, the double arrow jumps to newest, tap flips.
