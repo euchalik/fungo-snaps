@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: "19 */3 * * *"   # every 3 hours
   workflow_dispatch:
+    inputs:
+      level: { description: "Level to shoot (blank = today's)", required: false, default: "" }
 permissions:
   contents: write
 concurrency:
@@ -28,6 +30,8 @@ jobs:
       - name: Build the game copy
         run: bash gen/setup.sh
       - name: Shoot
+        env:
+          LEVEL: ${{ github.event.inputs.level }}
         run: |
           python3 gen/plan.py | tee plan.out
           echo "RUN=$(tail -1 plan.out | python3 -c 'import json,sys;print(json.load(sys.stdin)["out"])')" >> $GITHUB_ENV

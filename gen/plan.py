@@ -13,7 +13,9 @@ CLIPS = [("DanceArmsUp", 2.5, True, "Excited"), ("Wave", 0.8, False, "Excited"),
          ("Idle", 1.0, True, "Surprised"), ("DanceArmsUp", 0.5, True, "Excited")]
 now = datetime.datetime.now(zoneinfo.ZoneInfo("America/Los_Angeles"))
 day = now.date().isoformat()
-level = os.environ.get("LEVEL") or LEVELS[now.date().toordinal() % len(LEVELS)]
+# Retro Consoles is left out of the automatic rotation: its camera goes black or jumps on the GitHub runners.
+AUTO = [L for L in LEVELS if L != "Retro Consoles"]
+level = os.environ.get("LEVEL") or AUTO[now.date().toordinal() % len(AUTO)]
 J = json.load(open(R + "/journal.json"))
 used = [e for e in J["entries"] if e["day"] == day]
 rnd = random.Random(now.timestamp())
