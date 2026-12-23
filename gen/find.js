@@ -35,9 +35,9 @@ const SP=JSON.parse(require('fs').readFileSync(process.env.SPEC,'utf8'));
         if(!pts.length) return {err:'no geometry'};
         const V=C.matrixWorldInverse.elements, Pm=C.projectionMatrix.elements; const xs=[],ys=[];
         for(const q of pts){ const v=tf(V,q[0],q[1],q[2]); if(v[2]>=0) return {behind:true}; const n=tf(Pm,v[0],v[1],v[2]); xs.push((n[0]+1)/2*innerWidth); ys.push((1-n[1])/2*innerHeight); }
-        Z.grp.visible=false; return {x0:Math.min(...xs),x1:Math.max(...xs),y0:Math.min(...ys),y1:Math.max(...ys),w:innerWidth,h:innerHeight}; }catch(e){ return {err:String(e)}; } });
+        if(!Z.grp.__hk){ const g=Z.grp; let v=g.visible; Object.defineProperty(g,'visible',{configurable:true, get(){ return v && !window.__hideF; }, set(x){ v=x; }}); g.__hk=1; } window.__hideF=true; return {x0:Math.min(...xs),x1:Math.max(...xs),y0:Math.min(...ys),y1:Math.max(...ys),w:innerWidth,h:innerHeight}; }catch(e){ return {err:String(e)}; } });
       await p.waitForTimeout(400); await p.screenshot({path:fn+'_bg.png', timeout:600000});
-      await p.evaluate(()=>{ try{ window.__ZF.grp.visible=true; }catch(e){} }); await p.waitForTimeout(300);
+      await p.evaluate(()=>{ window.__hideF=false; }); await p.waitForTimeout(300);
       require('fs').writeFileSync(fn+'.box.json', JSON.stringify(box)); } }
   await p.evaluate(()=>{ window.__camVar=null; });
   console.log('ok',F.id, at, JSON.stringify(await p.evaluate(()=>({g:player.grounded, cr:player.crouch||player.ducking||null, st:player.state||null, sc:window.__ZF.grp.scale.toArray().map(v=>+v.toFixed(2)), w:window.__ZF.w?Object.fromEntries(Object.entries(window.__ZF.w).filter(([k,v])=>typeof v==='number'&&v>0.05).map(([k,v])=>[k,+v.toFixed(2)])):null}))));
