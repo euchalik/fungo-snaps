@@ -1,4 +1,9 @@
-# Fungo journal: one live entry (run every 3 hours)
+# Fungo journal
+
+Runs automatically: .github/workflows/journal.yml (GitHub Actions, every 3 hours, no Claude). It shoots with gen/plan.py, picks a frame and a caption with gen/auto.py (mask frames + gen/bank.json), and pushes.
+To add captions, edit gen/bank.json. To run it now: Actions tab > Fungo journal entry > Run workflow.
+
+## Doing one entry by hand (with Claude)
 
 Eric's rules: do the whole run without stopping or asking. American spelling. Never tell him something is done unless you checked it.
 

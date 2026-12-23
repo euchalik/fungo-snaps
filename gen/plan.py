@@ -1,8 +1,9 @@
 # Plans and shoots one journal entry run: today's level, 3 candidate spots, safe game clips only.
-# Usage: python3 gen/plan.py            -> shoots into /home/claude/shots/gen/<stamp>/ and writes sheet.jpg there
+# Usage: python3 gen/plan.py   -> shoots into $WORK/shots/gen/<stamp>/ and writes sheet.jpg there
 import json, os, random, subprocess, datetime, glob, zoneinfo
 G = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(G)
-BUILD = "/home/claude/shootbuild"
+WORK = os.environ.get("WORK", "/home/claude")
+BUILD = WORK + "/shootbuild"
 LEVELS = ["Beach", "Leaf Pile", "Supermarket", "Orbit", "Bath Time", "Stork Marsh", "Canopy 3D", "Climb 3D",
           "Great Oak", "Carousel", "Christmas Eve", "Clay Climb", "Coral Reef", "Living Room", "Cactus Sunset",
           "Dishwasher", "Woven Tree", "Block Tower", "String Lights", "Art Table", "Road Trip", "Practice Path",
@@ -43,13 +44,14 @@ for k, c in enumerate(cands):
                   "look": round(c["look"] + rnd.uniform(-0.3, 0.3), 2), "wait": 4500, "cam": cam,
                   "vars": [cam, jit(cam), jit(cam)]})
 stamp = now.strftime("%Y%m%d_%H%M")
-out = f"/home/claude/shots/gen/{stamp}"; os.makedirs(out, exist_ok=True)
+out = f"{WORK}/shots/gen/{stamp}"; os.makedirs(out, exist_ok=True)
 spec = out + "/spec.json"; json.dump({"level": level, "finds": finds}, open(spec, "w"))
-env = dict(os.environ, SPEC=spec, OUT=out, NODE_PATH="/home/claude/.npm-global/lib/node_modules")
+env = dict(os.environ, SPEC=spec, OUT=out, MASK="1")
+env.setdefault("NODE_PATH", "/home/claude/.npm-global/lib/node_modules")
 with open(out + "/shoot.log", "w") as log:
     subprocess.run(["timeout", "1500", G + "/run_srv.sh", BUILD, "node", G + "/find.js"], env=env, stdout=log, stderr=log)
 from PIL import Image, ImageDraw
-fs = sorted(glob.glob(out + "/c*.png")); S = 300; cols = 3; rows = max(1, (len(fs) + cols - 1) // cols)
+fs = sorted(f for f in glob.glob(out + "/c*.png") if not f.endswith("_bg.png")); S = 300; cols = 3; rows = max(1, (len(fs) + cols - 1) // cols)
 Sh = Image.new("RGB", (cols * S, rows * S), "white"); D = ImageDraw.Draw(Sh)
 for i, fp in enumerate(fs):
     Sh.paste(Image.open(fp).convert("RGB").resize((S, S)), ((i % cols) * S, (i // cols) * S))

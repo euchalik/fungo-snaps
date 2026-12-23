@@ -1,0 +1,3 @@
+gen/node_modules/
+gen/package-lock.json
+__pycache__/

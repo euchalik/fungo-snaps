@@ -1,0 +1,49 @@
+name: Fungo journal entry
+on:
+  schedule:
+    - cron: "19 */3 * * *"   # every 3 hours
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: journal
+  cancel-in-progress: false
+jobs:
+  shoot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      WORK: ${{ runner.temp }}/fungo
+      SUPER_FUNGO_TOKEN: ${{ secrets.SUPER_FUNGO_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install tools
+        run: |
+          pip install -q opencv-python-headless pillow tzdata
+          cd gen && npm install --no-save --no-audit --no-fund playwright@1.63.0 && npx playwright install --with-deps chromium
+      - name: Build the game copy
+        run: bash gen/setup.sh
+      - name: Shoot
+        run: |
+          python3 gen/plan.py | tee plan.out
+          echo "RUN=$(tail -1 plan.out | python3 -c 'import json,sys;print(json.load(sys.stdin)["out"])')" >> $GITHUB_ENV
+      - name: Pick a frame and make the card
+        id: card
+        run: |
+          set +e; python3 gen/auto.py "$RUN"; c=$?; set -e
+          if [ $c -eq 3 ]; then echo "skip=1" >> $GITHUB_OUTPUT; elif [ $c -ne 0 ]; then exit $c; fi
+      - name: Save the shoot for checking
+        if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: shoot, path: "${{ env.RUN }}", retention-days: 7, if-no-files-found: ignore }
+      - name: Push
+        if: steps.card.outputs.skip != '1'
+        run: |
+          git config user.name "Fungo journal"; git config user.email "actions@users.noreply.github.com"
+          git add journal journal.json
+          git commit -qm "Journal: $(python3 -c 'import json;print(json.load(open("journal.json"))["entries"][-1]["cap"])')"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

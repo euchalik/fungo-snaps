@@ -24,7 +24,21 @@ const SP=JSON.parse(require('fs').readFileSync(process.env.SPEC,'utf8'));
   await p.waitForTimeout(F.wait||6000);
   const vars=F.vars||[null];
   for(let k=0;k<vars.length;k++){ if(vars[k]){ await p.evaluate((V)=>{ window.__camVar=V; }, vars[k]); await p.waitForTimeout(1500); }
-    await p.screenshot({path:`${process.env.OUT||"/home/claude/shots/finds"}/${F.id}${vars.length>1?'_'+k:''}.png`, timeout:600000}); }
+    const fn=`${process.env.OUT||"/home/claude/shots/finds"}/${F.id}${vars.length>1?'_'+k:''}`;
+    await p.screenshot({path:fn+'.png', timeout:600000});
+    if(process.env.MASK){ // for the frame picker: where Fungo is on screen, and a frame without him
+      const box=await p.evaluate(()=>{ try{ const Z=window.__ZF, C=window.__cam; if(!C) return null; C.updateMatrixWorld();
+        const tf=(e,x,y,z)=>{ const w=e[3]*x+e[7]*y+e[11]*z+e[15]; return [(e[0]*x+e[4]*y+e[8]*z+e[12])/w,(e[1]*x+e[5]*y+e[9]*z+e[13])/w,(e[2]*x+e[6]*y+e[10]*z+e[14])/w]; };
+        const pts=[]; Z.grp.updateMatrixWorld(true);
+        Z.grp.traverse(o=>{ if(!o.geometry||!o.visible) return; const g=o.geometry; if(!g.boundingBox && g.computeBoundingBox) g.computeBoundingBox(); const B=g.boundingBox; if(!B) return; const e=o.matrixWorld.elements;
+          for(const a of [B.min.x,B.max.x]) for(const b of [B.min.y,B.max.y]) for(const c of [B.min.z,B.max.z]) pts.push(tf(e,a,b,c)); });
+        if(!pts.length) return {err:'no geometry'};
+        const V=C.matrixWorldInverse.elements, Pm=C.projectionMatrix.elements; const xs=[],ys=[];
+        for(const q of pts){ const v=tf(V,q[0],q[1],q[2]); if(v[2]>=0) return {behind:true}; const n=tf(Pm,v[0],v[1],v[2]); xs.push((n[0]+1)/2*innerWidth); ys.push((1-n[1])/2*innerHeight); }
+        Z.grp.visible=false; return {x0:Math.min(...xs),x1:Math.max(...xs),y0:Math.min(...ys),y1:Math.max(...ys),w:innerWidth,h:innerHeight}; }catch(e){ return {err:String(e)}; } });
+      await p.waitForTimeout(400); await p.screenshot({path:fn+'_bg.png', timeout:600000});
+      await p.evaluate(()=>{ try{ window.__ZF.grp.visible=true; }catch(e){} }); await p.waitForTimeout(300);
+      require('fs').writeFileSync(fn+'.box.json', JSON.stringify(box)); } }
   await p.evaluate(()=>{ window.__camVar=null; });
   console.log('ok',F.id, at, JSON.stringify(await p.evaluate(()=>({g:player.grounded, cr:player.crouch||player.ducking||null, st:player.state||null, sc:window.__ZF.grp.scale.toArray().map(v=>+v.toFixed(2)), w:window.__ZF.w?Object.fromEntries(Object.entries(window.__ZF.w).filter(([k,v])=>typeof v==='number'&&v>0.05).map(([k,v])=>[k,+v.toFixed(2)])):null}))));
  }
