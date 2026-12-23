@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 75
     env:
-      WORK: ${{ runner.temp }}/fungo
+      WORK: /home/runner/fungo
       SUPER_FUNGO_TOKEN: ${{ secrets.SUPER_FUNGO_TOKEN }}
     steps:
       - uses: actions/checkout@v4
