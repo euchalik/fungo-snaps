@@ -1,7 +1,7 @@
 # Polaroid cards on a dark ground, tilted, with soft shadow and rounded corners. Front: photo + caption. Back: note.
 import sys, json, math
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-FONT='/home/claude/fungo-snaps/gen/tanglewood.ttf'; F=lambda s: ImageFont.truetype(FONT,s)
+import os; FONT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'tanglewood.ttf'); F=lambda s: ImageFont.truetype(FONT,s)
 INK=(48,36,44); PAPER=(251,249,244); BG=(38,24,48)
 def wrap(d,t,f,w):
     out=[];l=''
