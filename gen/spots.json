@@ -1,0 +1,1290 @@
+{
+"Bath Time": [
+{
+"x": 33.5,
+"cam": {
+"cx": 1.5,
+"dist": 5.5,
+"ch": 1.2,
+"lx": 0,
+"lh": 0,
+"fov": 48
+},
+"look": -1.4,
+"settle": 5000
+},
+{
+"x": 55.4,
+"cam": {
+"cx": 2.5,
+"dist": 11,
+"ch": 1.4,
+"lx": 4.3,
+"lh": 0.8,
+"fov": 60
+},
+"look": -0.8,
+"settle": 5000
+},
+{
+"x": 87.3,
+"cam": {
+"cx": -0.3,
+"dist": 5,
+"ch": 0.2,
+"lx": 0,
+"lh": 2.4,
+"fov": 64
+},
+"look": -1.3,
+"settle": 5000
+},
+{
+"x": "js:(()=>{ try{ bathTapOn(0); setTimeout(()=>{ try{ bathTapOn(0); }catch(e){} }, 6000); }catch(e){} return 103.3; })()",
+"cam": {
+"cx": -1.2,
+"dist": 7,
+"ch": 2.0,
+"lx": 0,
+"lz": -6,
+"lh": 3.0,
+"fov": 55
+},
+"look": -0.35,
+"settle": 4000
+},
+{
+"x": 38.0,
+"cam": {
+"cx": -0.5,
+"dist": 5,
+"ch": 1.4,
+"lx": 0.5,
+"lh": 0.0,
+"fov": 50
+},
+"look": -1.2,
+"settle": 5000
+}
+],
+"Snowfall": [
+{
+"x": 106,
+"cam": {
+"cx": -0.8,
+"dist": 6.0,
+"ch": 0.8,
+"lh": 1.0,
+"fov": 32
+},
+"look": -1.5,
+"settle": 5000
+},
+{
+"x": 129.5,
+"cam": {
+"cx": -1.5,
+"dist": 7.0,
+"ch": 1.3,
+"lx": 0.6,
+"lz": -3.0,
+"lh": 2.4,
+"fov": 38
+},
+"look": -1.2,
+"settle": 5000
+},
+{
+"x": 19.0,
+"cam": {
+"cx": -1,
+"dist": 8,
+"ch": 1.0,
+"lx": 2,
+"lh": 2,
+"fov": 42
+},
+"look": -1.0,
+"settle": 5000
+},
+{
+"x": 19.0,
+"cam": {
+"cx": 1,
+"dist": 7,
+"ch": 1.3,
+"lx": 1.5,
+"lh": 1.5,
+"fov": 40
+},
+"look": -1.0,
+"settle": 5000
+},
+{
+"x": 19.0,
+"cam": {
+"cx": 0.5,
+"dist": 5,
+"ch": 2.6,
+"lx": 1.0,
+"lh": 0.6,
+"fov": 48
+},
+"look": -1.0,
+"settle": 5000
+},
+{
+"x": 25.0,
+"cam": {
+"cx": 0.5,
+"dist": 5,
+"ch": 2.6,
+"lx": 1.0,
+"lh": 0.6,
+"fov": 48
+},
+"look": -1.0,
+"settle": 5000
+}
+],
+"Carousel": [
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.08)))+0.5; })()",
+"cam": {
+"cx": 0.8,
+"dist": 7.5,
+"ch": 1.6,
+"lx": 0.5,
+"lh": 1.2,
+"fov": 52
+},
+"look": -1.5,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.5)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -0.9,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.7)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -2.2,
+"settle": 4500
+}
+],
+"Leaf Pile": [
+{
+"x": 37.5,
+"cam": {
+"cx": 0.6,
+"dist": 4.6,
+"ch": 0.9,
+"lx": 0.6,
+"lh": 1.0,
+"fov": 46
+},
+"look": -1.6,
+"settle": 5000
+},
+{
+"x": 39.5,
+"cam": {
+"cx": 0.0,
+"dist": 5.2,
+"ch": 1.1,
+"lx": 1.6,
+"lh": 1.5,
+"fov": 50
+},
+"look": -0.6,
+"settle": 5000
+},
+{
+"x": "js:(()=>{ player.y=(46+4)*TILE-player.h-4; return 163.5; })()",
+"cam": {
+"cx": 0,
+"dist": 4.5,
+"ch": 1.2,
+"lx": 1.0,
+"lh": 1.0,
+"fov": 50
+},
+"look": -0.7,
+"settle": 6000
+}
+],
+"Art Table": [
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.08)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.5,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.5)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -0.9,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.7)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -2.2,
+"settle": 4500
+}
+],
+"Great Oak": [
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.08)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.5,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.28)))+0.5; })()",
+"cam": {
+"cx": 0.8,
+"dist": 7.5,
+"ch": 1.6,
+"lx": 0.5,
+"lh": 1.2,
+"fov": 52
+},
+"look": -1.2,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.7)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -2.2,
+"settle": 4500
+}
+],
+"Orbit": [
+{
+"x": 17.6,
+"cam": {
+"cx": 1.0,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.5,
+"lh": 0.6,
+"fov": 50
+},
+"look": -0.9,
+"settle": 5000
+},
+{
+"x": 24.0,
+"cam": {
+"cx": -1.5,
+"dist": 7,
+"ch": 2.0,
+"lx": 0,
+"lh": -0.3,
+"fov": 50
+},
+"look": -1.4,
+"settle": 5000
+},
+{
+"x": "js:(()=>{ setTimeout(()=>{ const Y=40*TILE-player.h; window.__holdY=setInterval(()=>{ try{ player.y=Y; player.vy=0; player.grounded=false; }catch(e){} },8); }, 600); return 27.2; })()",
+"cam": {
+"cx": 0.5,
+"dist": 6,
+"ch": 0.6,
+"lx": 0.3,
+"lh": 0.2,
+"fov": 50
+},
+"look": -1.3,
+"settle": 2500
+}
+],
+"Dishwasher": [
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.88)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.1,
+"settle": 9000
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.08)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.5,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.28)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.2,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.88)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.1,
+"settle": 4500
+}
+],
+"Coral Reef": [
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.08)))+0.5; })()",
+"cam": {
+"cx": 0.8,
+"dist": 7.5,
+"ch": 1.6,
+"lx": 0.5,
+"lh": 1.2,
+"fov": 52
+},
+"look": -1.5,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.88)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.1,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.5)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -0.9,
+"settle": 4500
+}
+],
+"String Lights": [
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.08)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.5,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.5)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -0.9,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.88)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.1,
+"settle": 4500
+}
+],
+"Woven Tree": [
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.08)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.5,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.28)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.2,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.88)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.1,
+"settle": 4500
+}
+],
+"Practice Path": [
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.08)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.5,
+"settle": 11000
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.08)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.5,
+"settle": 4500
+},
+{
+"x": 40.5,
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.3,
+"settle": 9000
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.28)))+0.5; })()",
+"cam": {
+"cx": 0.8,
+"dist": 7.5,
+"ch": 1.6,
+"lx": 0.5,
+"lh": 1.2,
+"fov": 52
+},
+"look": -1.2,
+"settle": 4500
+}
+],
+"Retro Consoles": [
+{
+"x": 17.0,
+"cam": {
+"cx": 0,
+"dist": 5,
+"ch": 1.0,
+"lx": 0,
+"lh": 0.9,
+"fov": 50
+},
+"look": -1.3,
+"settle": 9000
+},
+{
+"x": 19.5,
+"cam": {
+"cx": 0,
+"dist": 5,
+"ch": 1.0,
+"lx": 0,
+"lh": 0.9,
+"fov": 50
+},
+"look": -1.5,
+"settle": 9000
+},
+{
+"x": 18.0,
+"cam": {
+"cx": 0,
+"dist": 5,
+"ch": 1.0,
+"lx": 0,
+"lh": 0.9,
+"fov": 50
+},
+"look": -1.2,
+"settle": 9000
+},
+{
+"x": 20.5,
+"cam": {
+"cx": 0,
+"dist": 5,
+"ch": 1.0,
+"lx": 0,
+"lh": 0.9,
+"fov": 50
+},
+"look": -1.8,
+"settle": 9000
+},
+{
+"x": 16.0,
+"cam": {
+"cx": 0,
+"dist": 5,
+"ch": 1.0,
+"lx": 0,
+"lh": 0.9,
+"fov": 50
+},
+"look": -1.3,
+"settle": 9000
+},
+{
+"x": 19.5,
+"cam": {
+"cx": 0,
+"dist": 5,
+"ch": 1.0,
+"lx": 0,
+"lh": 0.9,
+"fov": 50
+},
+"look": -1.5,
+"settle": 8000
+},
+{
+"x": 19.5,
+"cam": {
+"cx": -1.0,
+"dist": 3.5,
+"ch": 0.9,
+"lx": 0,
+"lh": 0.8,
+"fov": 55
+},
+"look": -1.5,
+"settle": 8000
+},
+{
+"x": 17.0,
+"cam": {
+"cx": -1.0,
+"dist": 3.5,
+"ch": 0.9,
+"lx": 0,
+"lh": 0.8,
+"fov": 55
+},
+"look": -1.3,
+"settle": 8000
+}
+],
+"Road Trip": [
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.08)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.5,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.28)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.2,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.7)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -2.2,
+"settle": 4500
+}
+],
+"Beach": [
+{
+"x": 36,
+"cam": {
+"cx": -0.5,
+"dist": 5.2,
+"ch": 1.0,
+"lx": -0.7,
+"lh": 0.9,
+"fov": 42
+},
+"look": -2.4,
+"settle": 5000
+},
+{
+"x": 58,
+"cam": {
+"cx": 1.5,
+"dist": 6.5,
+"ch": 1.1,
+"lx": 1.6,
+"lh": 0.7,
+"fov": 36
+},
+"look": -0.8,
+"settle": 5000
+},
+{
+"x": 66,
+"cam": {
+"cx": 0,
+"dist": 9,
+"ch": 1.8,
+"lx": 3,
+"lh": 3,
+"fov": 50
+},
+"look": -1.3,
+"settle": 5000
+},
+{
+"x": "js:(()=>{const s=__b2S.sung; const w=new THREE.Vector3(); s.g.getWorldPosition(w); const v=new THREE.Vector3(); __ZF.grp.getWorldPosition(v); const off=player.x/TILE - v.x/TILE; console.log(\"PROBE off\",off.toFixed(2),\"gw\",(w.x/TILE).toFixed(2)); return w.x/TILE+off+1.5; })()",
+"cam": {
+"cx": -1.8,
+"dist": 4.4,
+"ch": 0.9,
+"lx": -0.9,
+"lz": 0.3,
+"lh": 0.4,
+"fov": 42
+},
+"look": -2.2,
+"settle": 5000
+},
+{
+"x": "js:(()=>{const G=__b2S.hc; if(!G) return 206; G.found=5; for(const c of G.cr){ c.st='go'; c.t=1; c.gdir=1; c.gx=c.x; } console.log('PROBE party', G.cr.length); return 206; })()",
+"cam": {
+"cx": -2,
+"dist": 8,
+"ch": 1.4,
+"lx": 0.5,
+"lh": 1.1,
+"fov": 50
+},
+"look": -1.5,
+"settle": 9000
+},
+{
+"x": "js:(()=>{ window.__acc={}; clearInterval(window.__noG); window.__noG=setInterval(()=>{ window.__acc={}; },8); return 36; })()",
+"cam": {
+"cx": -0.5,
+"dist": 5.2,
+"ch": 1.0,
+"lx": -0.7,
+"lh": 0.9,
+"fov": 42
+},
+"look": -2.4,
+"settle": 5000
+},
+{
+"x": "js:(()=>{ window.__acc={}; clearInterval(window.__noG); window.__noG=setInterval(()=>{ window.__acc={}; },8); return 58; })()",
+"cam": {
+"cx": 1.5,
+"dist": 6.5,
+"ch": 1.1,
+"lx": 1.6,
+"lh": 0.7,
+"fov": 36
+},
+"look": -0.8,
+"settle": 5000
+},
+{
+"x": "js:(()=>{ window.__acc={}; clearInterval(window.__noG); window.__noG=setInterval(()=>{ window.__acc={}; },8); return 66; })()",
+"cam": {
+"cx": 0,
+"dist": 9,
+"ch": 1.8,
+"lx": 3,
+"lh": 3,
+"fov": 50
+},
+"look": -1.3,
+"settle": 5000
+},
+{
+"x": "js:(()=>{ window.__acc={}; clearInterval(window.__noG); window.__noG=setInterval(()=>{ window.__acc={}; },8); const s=__b2S.sung; s.done=false; s.g.visible=true; const w=new THREE.Vector3(); s.g.getWorldPosition(w); const v=new THREE.Vector3(); __ZF.grp.getWorldPosition(v); const off=player.x/TILE - v.x/TILE; return w.x/TILE+off+2.3; })()",
+"cam": {
+"cx": -1.4,
+"dist": 4.6,
+"ch": 0.9,
+"lx": -1.3,
+"lz": 0.3,
+"lh": 0.35,
+"fov": 44
+},
+"look": -2.4,
+"settle": 5000
+},
+{
+"x": "js:(()=>{ window.__acc={}; clearInterval(window.__noG); window.__noG=setInterval(()=>{ window.__acc={}; },8); return (()=>{const G=__b2S.hc; if(!G) return 206; G.found=5; for(const c of G.cr){ c.st='go'; c.t=1; c.gdir=1; c.gx=c.x; } console.log('PROBE party', G.cr.length); return 206; })(); })()",
+"cam": {
+"cx": -2,
+"dist": 8,
+"ch": 1.4,
+"lx": 0.5,
+"lh": 1.1,
+"fov": 50
+},
+"look": -1.5,
+"settle": 9000
+}
+],
+"Stork Marsh": [
+{
+"x": "js:(()=>{ const b=STORK.birds[2]; b.x0=60.6*TILE; b.x1=61.6*TILE; b.x=61*TILE; console.log('PROBE birds '+STORK.birds.map(q=>(q.x/TILE).toFixed(1)).join(',')); return 57.2; })()",
+"cam": {
+"cx": -2,
+"dist": 6.5,
+"ch": 0.8,
+"lx": 2.0,
+"lh": 2.6,
+"fov": 58
+},
+"look": -0.7,
+"settle": 5000
+},
+{
+"x": "js:(()=>{ const b=STORK.birds[3]; b.x0=76*TILE; b.x1=78*TILE; b.x=77*TILE; setTimeout(()=>{ window.__rideT=setInterval(()=>{ try{ player.x=b.x-player.w/2; player.vx=0; window.__frz=player.x/TILE; }catch(e){} },8); }, 300); return 77; })()",
+"cam": {
+"cx": 1.5,
+"dist": 8,
+"ch": 0.8,
+"lx": 0,
+"lh": -1.2,
+"fov": 55
+},
+"look": -1.3,
+"settle": 5000
+},
+{
+"x": 106.8,
+"cam": {
+"cx": -1.5,
+"dist": 4,
+"ch": 0.7,
+"lx": 0,
+"lh": 0.7,
+"fov": 46
+},
+"look": -1.0,
+"settle": 5000
+},
+{
+"x": "js:(()=>{ for(const b of STORK.birds){ if(b.x1>98*TILE && b.x0<114*TILE){ b.x0=b.x1=b.x=90*TILE; } } return 106.8; })()",
+"cam": {
+"cx": -1.5,
+"dist": 4,
+"ch": 0.7,
+"lx": 0,
+"lh": 0.7,
+"fov": 46
+},
+"look": -1.0,
+"settle": 5000
+}
+],
+"Clay Climb": [
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.08)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.5,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.28)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.2,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.7)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -2.2,
+"settle": 4500
+}
+],
+"Canopy 3D": [
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.08)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.5,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.28)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.2,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.7)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -2.2,
+"settle": 4500
+}
+],
+"Block Tower": [
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.08)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.5,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.28)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.2,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.5)))+0.5; })()",
+"cam": {
+"cx": 0.8,
+"dist": 7.5,
+"ch": 1.6,
+"lx": 0.5,
+"lh": 1.2,
+"fov": 52
+},
+"look": -0.9,
+"settle": 4500
+}
+],
+"Bouquet": [
+{
+"x": 12.5,
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -2.2,
+"settle": 8000
+},
+{
+"x": 45.5,
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.5,
+"settle": 8000
+},
+{
+"x": 150.5,
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.0,
+"settle": 8000
+}
+],
+"Supermarket": [
+{
+"x": 13.5,
+"cam": {
+"cx": 0.6,
+"dist": 5.6,
+"ch": 0.8,
+"lx": 1.0,
+"lh": 0.7,
+"fov": 50
+},
+"look": -1.25,
+"settle": 9000
+},
+{
+"x": 196,
+"cam": {
+"cx": -1.2,
+"dist": 5.5,
+"ch": 1.6,
+"lx": 0.5,
+"lh": 1.2,
+"fov": 46
+},
+"look": -1.4,
+"settle": 5000
+},
+{
+"x": 262,
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.2,
+"lx": 0.6,
+"lh": 0.8,
+"fov": 46
+},
+"look": -1.2,
+"settle": 3000
+}
+],
+"Living Room": [
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.28)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.2,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.5)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -0.9,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.7)))+0.5; })()",
+"cam": {
+"cx": 0.8,
+"dist": 7.5,
+"ch": 1.6,
+"lx": 0.5,
+"lh": 1.2,
+"fov": 52
+},
+"look": -2.2,
+"settle": 4500
+}
+],
+"Cactus Sunset": [
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.08)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.5,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.28)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.2,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.88)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.1,
+"settle": 4500
+}
+],
+"Climb 3D": [
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.08)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.5,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.28)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.2,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.7)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -2.2,
+"settle": 4500
+}
+],
+"Christmas Eve": [
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.28)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -1.2,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.5)))+0.5; })()",
+"cam": {
+"cx": -0.6,
+"dist": 5,
+"ch": 1.0,
+"lx": 0.3,
+"lh": 0.9,
+"fov": 48
+},
+"look": -0.9,
+"settle": 4500
+},
+{
+"x": "js:(()=>{ const R=LEVELS[levelIdx].rows; const W=Math.max(...R.map(r=>(r&&r.length)||0)); return Math.max(4, Math.min(W-6, Math.round(W*0.08)))+0.5; })()",
+"cam": {
+"cx": 0.8,
+"dist": 7.5,
+"ch": 1.6,
+"lx": 0.5,
+"lh": 1.2,
+"fov": 52
+},
+"look": -1.5,
+"settle": 4500
+}
+]
+}
