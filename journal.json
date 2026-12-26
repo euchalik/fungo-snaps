@@ -109,6 +109,16 @@
    "b": "journal/j20261226_0226_b.jpg",
    "cap": "The big tree",
    "note": "The oak was older than anything. He patted the bark to say hello."
+  },
+  {
+   "id": "j20261226_0958",
+   "day": "2026-12-26",
+   "level": "Great Oak",
+   "t": "2026-12-26T09:58-08:00",
+   "f": "journal/j20261226_0958_f.jpg",
+   "b": "journal/j20261226_0958_b.jpg",
+   "cap": "Up the trunk",
+   "note": "There was a path going up the trunk. He took it."
   }
  ]
 }
