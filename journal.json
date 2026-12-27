@@ -129,6 +129,16 @@
    "b": "journal/j20261226_1415_b.jpg",
    "cap": "Bark",
    "note": "The bark had cracks big enough to hide in. He peeked into one."
+  },
+  {
+   "id": "j20261226_2203",
+   "day": "2026-12-26",
+   "level": "Great Oak",
+   "t": "2026-12-26T22:03-08:00",
+   "f": "journal/j20261226_2203_f.jpg",
+   "b": "journal/j20261226_2203_b.jpg",
+   "cap": "Under the branches",
+   "note": "The branches made a roof over everything. It was cool and shady."
   }
  ]
 }
