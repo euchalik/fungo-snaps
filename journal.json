@@ -219,6 +219,16 @@
    "b": "journal/j20261231_0940_b.jpg",
    "cap": "Under the couch",
    "note": "Dark and dusty under there. He decided not to look too closely."
+  },
+  {
+   "id": "j20261231_1604",
+   "day": "2026-12-31",
+   "level": "Living Room",
+   "t": "2026-12-31T16:04-08:00",
+   "f": "journal/j20261231_1604_f.jpg",
+   "b": "journal/j20261231_1604_b.jpg",
+   "cap": "Cushions",
+   "note": "Soft cushions everywhere. He bounced on one."
   }
  ]
 }
